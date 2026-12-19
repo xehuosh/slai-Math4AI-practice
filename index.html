@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#132a61">
+<title>Math4AI · 人工智能数学练习室</title>
+<meta name="description" content="英文人工智能数学练习题，覆盖线性代数、概率与统计、优化方法。含手写证明、双语解析、作业例题和原创练习。">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="vendor/katex/katex.min.js"></script>
+<script defer src="vendor/icons.js"></script>
+<script defer src="data/la.js"></script>
+<script defer src="data/stat.js"></script>
+<script defer src="data/opt.js"></script>
+<script defer src="data/extended.js"></script>
+<script defer src="data/mock.js"></script>
+<script defer src="topics.js"></script>
+<script defer src="mesh.js"></script>
+<script defer src="ink.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap top"><a href="./" class="brand"><img src="logo.svg" width="36" height="36" alt="">Math<span>4</span>AI <em>Practice Lab</em></a><div id="tools"></div></div></header>
+<main class="wrap">
+<section class="hero">
+  <canvas id="mesh" aria-hidden="true"></canvas>
+  <div class="heroContent">
+    <div class="overline">MATHEMATICS FOR AI</div>
+    <h1 id="heading">人工智能数学 · 期末练习</h1>
+    <div id="stats" aria-live="polite"></div>
+  </div>
+</section>
+<div class="workspace">
+  <aside id="nav"></aside>
+  <section id="panel">
+    <div id="toolbar"></div>
+    <div id="position"></div>
+    <article id="card" aria-label="Question"><p>正在载入题库…</p></article>
+    <div id="under"></div>
+  </section>
+</div>
+</main>
+<footer class="wrap" id="foot"></footer>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<input type="file" accept="application/json,.json" hidden id="importInput">
+<noscript>请使用已启用 JavaScript 的浏览器打开本站。</noscript>
+</body>
+</html>
